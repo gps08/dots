@@ -7,6 +7,7 @@ vim.pack.add({ 'https://github.com/nvim-mini/mini.nvim' })
 vim.pack.add({ 'https://github.com/ibhagwan/fzf-lua' })
 vim.pack.add({ 'https://github.com/lewis6991/gitsigns.nvim' })
 vim.pack.add({ 'https://github.com/folke/which-key.nvim' })
+-- vim.pack.add({ 'https://github.com/mellowcandle/vim-bitwise' })
 
 -- plugin configs
 require('mini.starter').setup()
