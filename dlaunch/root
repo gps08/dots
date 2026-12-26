@@ -5,16 +5,18 @@ network=kitty impala
 python=kitty python3
 nvtop=kitty nvtop
 
-# apps
-steam
+# games
 minecraft=prismlauncher
+terraria=steam steam://rungameid/105600
+steam
+
+# apps
 nbtexplorer
 qbittorrent
 gparted
 darktable
 pavucontrol
 soundsel
-tor=tor-browser
 scrot=xfce4-screenshooter
 mount=dmount
 dmenu_run

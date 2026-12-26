@@ -18,8 +18,16 @@ max_width = 1200
 
 [tasks]
 image_bound = [ 20000, 20000 ]
+image_alloc = 1072741824 # 1024 MB
 
 [plugin]
+prepend_preloaders = [
+  { mime = "{audio,video,image}/*", run = "mediainfo" },
+  { mime = "application/{subrip,postscript,illustrator,dvb.ait,vnd.adobe.illustrator,eps}", run = "mediainfo" }, # .srt subtitle, adobe illustrator, adobe photoshop file
+  { mime = "{video}/*", run = "mediainfo --no-preview" } # hide image prebiew for video
+]
 prepend_previewers = [
-    { mime = "audio/*",   run = "exifaudio"}
+  { mime = "{audio,video,image}/*", run = "mediainfo" },
+  { mime = "application/{subrip,postscript,illustrator,dvb.ait,vnd.adobe.illustrator,eps}", run = "mediainfo" },
+  { mime = "{video}/*", run = "mediainfo --no-preview" }
 ]
